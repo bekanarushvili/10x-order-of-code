@@ -1,3 +1,5 @@
+// IMPORTANT NOTE: This single ring-views.js file covers both the Hard practice ("Three Views of the Ring") and the Team Challenge (+30 XP)
+
 // Apprentice data: fixed values with const, mutable progress with let
 const apprenticeName = "ბექა";
 const birthYear = 2000;
