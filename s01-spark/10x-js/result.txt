@@ -1,0 +1,22 @@
+$ node riddle.js
+ბროლი 5 ნაპერწკალს ინახავს
+2 + 3
+20
+.../10x-frontend/10x-js/riddle.js:6
+consol.log("ბოლო სიტყვა");
+^
+
+ReferenceError: consol is not defined
+    at Object.<anonymous> (.../10x-frontend/10x-js/riddle.js:6:1)
+    at Module._compile (node:internal/modules/cjs/loader:1968:14)
+    at Object..js (node:internal/modules/cjs/loader:2108:10)
+    at Module.load (node:internal/modules/cjs/loader:1690:32)
+    at Module._load (node:internal/modules/cjs/loader:1480:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v26.14.0
+
+
+მე-6 ხაზზე წარმოქმნილი შეცდომის (ReferenceError) შემდეგ პროგრამის შესრულება ჩერდება, რის გამოც მე-7 ხაზი აღარ სრულდება და ტერმინალში აღარ იბეჭდება.
