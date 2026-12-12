@@ -1,0 +1,23 @@
+$ node predict.js   
+ალგორი: დონე 1
+ალგორი: დონე 2
+number string
+${level}
+.../10x-frontend/10x-order-of-code/s02-ring/predict.js:10
+name = "ვექტორი";
+     ^
+
+TypeError: Assignment to constant variable.
+    at Object.<anonymous> (.../10x-frontend/10x-order-of-code/s02-ring/predict.js:10:6)
+    at Module._compile (node:internal/modules/cjs/loader:1968:14)
+    at Object..js (node:internal/modules/cjs/loader:2108:10)
+    at Module.load (node:internal/modules/cjs/loader:1690:32)
+    at Module._load (node:internal/modules/cjs/loader:1480:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v26.14.0
+
+
+msg ცვლადმა მნიშვნელობა შექმნის მომენტშივე მიიღო (როცა level უდრიდა 1-ს), ამიტომ level-ის შემდგომმა 2-მდე შეცვლამ მასზე აღარ იმოქმედა და პირველ ხაზზე „დონე 1“ დაიბეჭდა. მეოთხე ხაზზე კი ${level} ჩვეულებრივ ტექსტად დაიბეჭდა, რადგან ${} ინტერპოლაცია ორმაგ ბრჭყალებში ("...") არ მუშაობს და მხოლოდ უკუაპოსტროფებში (`...`) სრულდება.
