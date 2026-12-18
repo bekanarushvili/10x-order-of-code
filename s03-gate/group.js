@@ -1,3 +1,5 @@
+// IMPORTANT NOTE: This single group.js file covers both the Hard practice ("The Group Toll") and the Team Challenge (+40 XP)
+
 const groupSize = 7;
 const pricePerPerson = 10;
 
