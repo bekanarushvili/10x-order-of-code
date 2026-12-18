@@ -24,14 +24,14 @@ node ring.js
 - Operator precedence and explicit parenthesization (`fullBundles` computed via `leftover`, grouped `totalFee`)
 - Compound assignment operators (`+=`, `-=`, `*=`, `++`) without repeating `coins = coins ...`
 - Explicit vs. implicit type coercion (`coinsText + 5` vs. `Number(coinsText) + 5`, `String(itemCount)`, and `parseInt("12.9")`)
-- Writing pre-execution predictions (`// ვარაუდი:`) and comparing them against actual Node.js console output and review notes
+- Writing pre-execution predictions and comparing them against actual Node.js console output and review notes
 
 ## Optional Practice Exercises
 Completed alongside the main quest for hands-on reinforcement:
 - `coins.js` - Tracks `coins` (`10`) across sequential `+=`, `-=`, `*=`, and `++` updates without `coins = coins` reassignment (`15`, `12`, `24`, `25`).
 - `parity.js` - Prints even/odd checks for `14`, `7`, and `0` using template literals and `% 2 === 0` without `if` (verified with `a = 9`).
 - `guard.js` - Evaluates `canOpen`, `nightPass`, `canEnter`, and `mustWait` using `&&`, `||`, and `!` without `if` (verified with `hasKey = false`).
-- `convert.js` - Compares `a + b`, `a - b`, `Number(a) + b`, `String(b) + a`, and `parseInt("3.99")` with `// ვარაუდი:` comments and end-of-file review notes.
+- `convert.js` - Compares `a + b`, `a - b`, `Number(a) + b`, `String(b) + a`, and `parseInt("3.99")` with `// Prediction:` comments and end-of-file review notes.
 - `camp.js` - Distributes `students` (`23`) into rooms (`roomSize = 4`) and weeks (`totalDays = 45`) using `%`, `-`, `/`, and `===` without `if` or `Math` (verified with `students = 24, totalDays = 14` and `students = 3`).
 - `scales.js` - Fixes operator precedence, string coercion, and strict equality (`===`) in four lines with inline error explanations (verified with `count = 4`).
 - `receipt.js` - Formats an 8-line gate receipt in a single `console.log` and template literal using `Number(coinsText)` and `>=` (verified with `coinsText = "40"` and `itemCount = 5`).
